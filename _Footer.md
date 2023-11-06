@@ -1,0 +1,1 @@
+Hardware WiKi | [Open-source hardware](https://vroland.github.io/epdiy-hardware) | [epdiy component / Firmware](https://github.com/vroland/epdiy)
